@@ -17,15 +17,21 @@ adds the quantities and timings that make it cookable tonight (500ml
 stock, 10 minutes, 1 tbsp miso, 2-minute noodles), specifies a jammy
 egg and scallions, and ends on the memorable trick: a squeeze of
 lemon, whose acid lifts the miso-sesame richness instead of more salt.
+
+Second revision: the oils and lemon were still unmeasured, so a heavy
+hand could drown the broth. Compressing "and/minutes" to "&/min" frees
+exactly enough room to pin them down -- 1 tsp sesame oil, 1 tsp chili
+oil, one lemon wedge -- at the same 194 characters, still one line.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Simmer 500ml chicken stock with ginger and kombu 10 minutes, "
-    "whisk in 1 tbsp miso plus sesame oil, cook fresh ramen 2 minutes, "
-    "top with jammy egg, scallions and chili oil, then squeeze in lemon."
+    "Simmer 500ml chicken stock with ginger & kombu 10 min, "
+    "whisk in 1 tbsp miso + 1 tsp sesame oil, boil fresh ramen 2 min, "
+    "top with jammy egg, scallions & 1 tsp chili oil, "
+    "squeeze in a lemon wedge."
 )
 
 
